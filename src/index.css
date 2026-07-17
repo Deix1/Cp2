@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #edeff1;
+  color: #222222;
+  
+}
+
+button,
+input {
+  font-family: "calibri", sans-serif;
+}

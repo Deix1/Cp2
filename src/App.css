@@ -1,0 +1,223 @@
+.contenedor {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+   font-size: 40px;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.seccion-formulario {
+  background-color: rgb(255, 255, 255);
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+.seccion-contactos {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.grupo-campo {
+  margin-bottom: 18px;
+}
+
+.grupo-campo label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.grupo-campo input {
+  width: 100%;
+  padding: 11px;
+  box-sizing: border-box;
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.grupo-campo input:focus {
+  border-color: transparent;
+  outline: 2px solid #4c76c9;
+}
+
+.mensaje-error {
+  margin: 6px 0 0;
+  color: #a72626;
+  font-size: 14px;
+}
+
+.botones-formulario {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.boton-guardar {
+  background-color: #031b40;
+}
+
+.boton-cancelar {
+  background-color: #666666;
+}
+
+.encabezado-contactos {
+  margin-bottom: 20px;
+}
+
+.encabezado-contactos h2 {
+  margin-bottom: 15px;
+}
+
+.buscador {
+  margin-bottom: 20px;
+}
+
+.buscador label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.buscador input {
+  width: 100%;
+  padding: 11px;
+  box-sizing: border-box;
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.buscador input:focus {
+  border-color: transparent;
+  outline: 2px solid #4c76c9;
+}
+
+
+
+.lista-contactos {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+.tarjeta-contacto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid #dddddd;
+  border-radius: 7px;
+}
+
+.informacion-contacto h3 {
+  margin: 0 0 12px;
+}
+
+.informacion-contacto p {
+  margin: 6px 0;
+  word-break: break-word;
+ 
+}
+
+.botones-contacto {
+  display: flex;
+  gap: 10px;
+}
+
+.boton-editar {
+  background-color: #00b6c3;
+}
+
+.boton-eliminar {
+  background-color: #280000;
+}
+
+.confirmacion-eliminacion {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #000000;
+  border-radius: 7px;
+  background-color: #a4a2a5;
+  color: #000000;
+}
+
+.confirmacion-eliminacion p {
+  margin: 0 0 12px;
+}
+
+.botones-confirmacion {
+  display: flex;
+  gap: 10px;
+}
+
+.sin-contactos {
+  margin: 20px 0 0;
+  text-align: center;
+  color: #8b8787;
+}
+
+@media (max-width: 600px) {
+  .contenedor {
+    width: 92%;
+    margin: 20px auto;
+  }
+
+  .seccion-formulario,
+  .seccion-contactos {
+    padding: 18px;
+  }
+
+  .tarjeta-contacto {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .botones-contacto {
+    width: 100%;
+  }
+
+  .botones-contacto button {
+    flex: 1;
+  }
+
+  .botones-formulario {
+    flex-direction: column;
+  }
+
+  .botones-formulario button {
+    width: 100%;
+  }
+
+  .botones-confirmacion {
+    flex-direction: column;
+  }
+}
